@@ -1,0 +1,28 @@
+{
+  "name": "reachinbox-onebox",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.11.0",
+    "@qdrant/qdrant-js": "^1.15.1",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.8.1",
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "imap": "^0.8.19",
+    "mailjs": "^0.1.18",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/imap": "^0.8.42"
+  }
+}
